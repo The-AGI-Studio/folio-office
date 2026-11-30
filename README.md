@@ -4,7 +4,6 @@
 
 An offline desktop workspace for documents, spreadsheets, presentations, and notebooks, with a shared local engine that people use through the UI and AI agents call through CLI or MCP.
 
-[![CI](https://github.com/The-AGI-Studio/folio-office/actions/workflows/ci.yml/badge.svg)](https://github.com/The-AGI-Studio/folio-office/actions/workflows/ci.yml)
 [![Source license: Apache 2.0](https://img.shields.io/badge/original_source-Apache_2.0-blue.svg)](LICENSE)
 
 ![Folio Office workspace with synthetic example files](docs/assets/workspace.png)
@@ -86,7 +85,7 @@ Folio Office is an independent project by The AGI Studio. It is not affiliated w
 
 ## How this was built
 
-Folio Office is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents (OpenAI Codex and Claude Code) working from written specifications. Our practice is that a separate agent session, not the one that wrote a change, reviews it before it is merged. Shrish Manglik sets the direction and is accountable for what ships.
+Folio Office is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents working from written specifications. Shrish Manglik sets the direction and is accountable for what ships.
 
 This is a statement about method, not about quality. The tests in this repository are the record of what works.
 
