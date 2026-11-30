@@ -85,9 +85,9 @@ Folio Office is an independent project by The AGI Studio. It is not affiliated w
 
 ## How this was built
 
-Folio Office is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents working from written specifications. Shrish Manglik sets the direction and is accountable for what ships.
+Folio Office is built by The AGI Studio, a one-person software company in Toronto. The code is written with AI coding agents. Shrish Manglik sets the direction and is accountable for what ships.
 
-This is a statement about method, not about quality. The tests in this repository are the record of what works.
+This is a statement about method, not about quality. The tests in this repository show what has been checked; a passing run does not mean there are no known defects.
 
 ## Contribute
 
