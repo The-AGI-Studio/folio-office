@@ -49,10 +49,10 @@
   "author": "The AGI Studio",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/shrishmanglik/folio-office.git"
+    "url": "git+https://github.com/The-AGI-Studio/folio-office.git"
   },
   "bugs": {
-    "url": "https://github.com/shrishmanglik/folio-office/issues"
+    "url": "https://github.com/The-AGI-Studio/folio-office/issues"
   },
-  "homepage": "https://github.com/shrishmanglik/folio-office#readme"
+  "homepage": "https://github.com/The-AGI-Studio/folio-office#readme"
 }
