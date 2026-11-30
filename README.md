@@ -4,7 +4,7 @@
 
 An offline desktop workspace for documents, spreadsheets, presentations, and notebooks, with a shared local engine that people use through the UI and AI agents call through CLI or MCP.
 
-[![CI](https://github.com/shrishmanglik/folio-office/actions/workflows/ci.yml/badge.svg)](https://github.com/shrishmanglik/folio-office/actions/workflows/ci.yml)
+[![CI](https://github.com/The-AGI-Studio/folio-office/actions/workflows/ci.yml/badge.svg)](https://github.com/The-AGI-Studio/folio-office/actions/workflows/ci.yml)
 [![Source license: Apache 2.0](https://img.shields.io/badge/original_source-Apache_2.0-blue.svg)](LICENSE)
 
 ![Folio Office workspace with synthetic example files](docs/assets/workspace.png)
@@ -26,7 +26,7 @@ This is an early, unsigned desktop application. It does **not** yet match Micros
 Install Node.js 22 and npm, then:
 
 ```sh
-git clone https://github.com/shrishmanglik/folio-office.git
+git clone https://github.com/The-AGI-Studio/folio-office.git
 cd folio-office
 npm ci
 npm run build
@@ -84,9 +84,15 @@ Third-party code retains its own licenses and notices. The current formula adapt
 
 Folio Office is an independent project by The AGI Studio. It is not affiliated with or endorsed by Microsoft.
 
+## How this was built
+
+Folio Office is built by The AGI Studio, a one-person software company in Toronto. The code is written by AI coding agents (OpenAI Codex and Claude Code) working from written specifications. Our practice is that a separate agent session, not the one that wrote a change, reviews it before it is merged. Shrish Manglik sets the direction and is accountable for what ships.
+
+This is a statement about method, not about quality. The tests in this repository are the record of what works.
+
 ## Contribute
 
-Start with [CONTRIBUTING.md](CONTRIBUTING.md), [the roadmap](docs/ROADMAP.md), and [open issues](https://github.com/shrishmanglik/folio-office/issues). Report vulnerabilities privately using [SECURITY.md](SECURITY.md).
+Start with [CONTRIBUTING.md](CONTRIBUTING.md), [the roadmap](docs/ROADMAP.md), and [open issues](https://github.com/The-AGI-Studio/folio-office/issues). Report vulnerabilities privately using [SECURITY.md](SECURITY.md).
 
 Pull requests describe the user-facing change and actual validation. Each merged pull request receives an automated summary with its merge commit and checks link. The initial source import is a commit, not a fabricated historical PR or merge.
 
